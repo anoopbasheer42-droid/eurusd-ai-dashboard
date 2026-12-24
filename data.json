@@ -1,446 +1,390 @@
 {
-    "signal": "SELL",
-    "reason": "Technical signal: Price below 20 EMA, RSI at 39.0.",
-    "personal_message": "Good morning, Boss. Stay disciplined today.",
+    "signal": "HOLD",
+    "reason": "While the Daily and 4H timeframes show a decent recovery off the 1.0667 support and the 1H trend leans bullish, the 1H RSI is already pushing into overbought territory at 69.7. Down on the 5m and 15m charts, price action is dead flat inside a 5-pip range during this off-session lull, offering zero momentum or clean entry triggers. With our conservative approach, we should wait for the London open to either give us a pullback toward 1.0680 or a high-volume breakout above 1.0697. A sustained break back below 1.0676 would invalidate this bullish recovery idea entirely.",
+    "personal_message": "Good morning, Boss! Did you manage to grab a solid breakfast yet, and did you remember to take your morning BP tablet? Get the kids' lunch sorted before the London bells ring\u2014we want you relaxed, energized, and ready when the real volume hits the tape today!",
     "confidence": "MEDIUM",
-    "price": "1.0677",
-    "entry": "1.0677",
-    "sl": "1.0689",
-    "tp": "1.0653",
-    "atr": "0.0008",
+    "price": "1.0689",
+    "entry": "1.0689",
+    "sl": "1.068",
+    "tp": "1.0707",
+    "atr": "0.0006",
     "support": "1.0667",
     "resistance": "1.0722",
     "mid_range": "1.0695",
-    "trend": "Downtrend (lower highs + lower lows)",
+    "trend": "Uptrend (higher highs + higher lows)",
     "swing_highs": [
-        "1.0708",
         "1.0707",
         "1.0707",
         "1.0699",
-        "1.0681"
+        "1.0681",
+        "1.0697"
     ],
     "swing_lows": [
-        "1.0697",
         "1.0678",
         "1.0692",
         "1.0675",
-        "1.0667"
+        "1.0667",
+        "1.0676"
     ],
-    "valid": "06:30 IST",
-    "candle_current": "Bearish candle. Open: 1.0677, Now: 1.0677. Sellers pushing down.",
-    "candle_1h": "1H candle at 1.0677. Below 20 EMA - downtrend.",
-    "candle_4h": "4H trend: bearish below moving averages.",
+    "valid": "12:23 IST",
+    "candle_current": "Bullish candle. Open: 1.0687, Now: 1.0689. Buyers in control.",
+    "candle_1h": "1H candle at 1.0689. Above 20 EMA - uptrend.",
+    "candle_4h": "4H trend: bullish above moving averages.",
     "candles_5m": [
         {
-            "time": "2026-12-23 18:25",
-            "open": 1.0679,
-            "high": 1.0679,
-            "low": 1.0678,
-            "close": 1.0678
+            "time": "2026-12-24 03:25",
+            "open": 1.0691,
+            "high": 1.0691,
+            "low": 1.0691,
+            "close": 1.0691
         },
         {
-            "time": "2026-12-23 18:30",
-            "open": 1.0677,
-            "high": 1.0677,
-            "low": 1.0676,
-            "close": 1.0677
+            "time": "2026-12-24 03:30",
+            "open": 1.0689,
+            "high": 1.0689,
+            "low": 1.0689,
+            "close": 1.0689
         },
         {
-            "time": "2026-12-23 18:35",
-            "open": 1.0677,
-            "high": 1.0677,
-            "low": 1.0677,
-            "close": 1.0677
+            "time": "2026-12-24 03:35",
+            "open": 1.0689,
+            "high": 1.0689,
+            "low": 1.0689,
+            "close": 1.0689
         },
         {
-            "time": "2026-12-23 18:40",
-            "open": 1.0678,
-            "high": 1.0678,
-            "low": 1.0676,
-            "close": 1.0677
+            "time": "2026-12-24 03:40",
+            "open": 1.0688,
+            "high": 1.0688,
+            "low": 1.0687,
+            "close": 1.0688
         },
         {
-            "time": "2026-12-23 18:45",
-            "open": 1.0677,
-            "high": 1.0678,
-            "low": 1.0676,
-            "close": 1.0678
+            "time": "2026-12-24 03:45",
+            "open": 1.0688,
+            "high": 1.0691,
+            "low": 1.0688,
+            "close": 1.0691
         },
         {
-            "time": "2026-12-23 18:50",
-            "open": 1.0677,
-            "high": 1.0677,
-            "low": 1.0677,
-            "close": 1.0677
+            "time": "2026-12-24 03:50",
+            "open": 1.0691,
+            "high": 1.0691,
+            "low": 1.0688,
+            "close": 1.0688
         },
         {
-            "time": "2026-12-23 18:55",
-            "open": 1.0678,
-            "high": 1.0678,
-            "low": 1.0677,
-            "close": 1.0677
+            "time": "2026-12-24 03:55",
+            "open": 1.0688,
+            "high": 1.0691,
+            "low": 1.0688,
+            "close": 1.0689
         },
         {
-            "time": "2026-12-23 19:00",
-            "open": 1.0678,
-            "high": 1.0678,
-            "low": 1.0678,
-            "close": 1.0678
+            "time": "2026-12-24 04:00",
+            "open": 1.0689,
+            "high": 1.0689,
+            "low": 1.0688,
+            "close": 1.0688
         },
         {
-            "time": "2026-12-23 19:05",
-            "open": 1.0678,
-            "high": 1.0678,
-            "low": 1.0677,
-            "close": 1.0677
+            "time": "2026-12-24 04:05",
+            "open": 1.0688,
+            "high": 1.0688,
+            "low": 1.0688,
+            "close": 1.0688
         },
         {
-            "time": "2026-12-23 19:10",
-            "open": 1.0677,
-            "high": 1.0677,
-            "low": 1.0677,
-            "close": 1.0677
+            "time": "2026-12-24 04:10",
+            "open": 1.0688,
+            "high": 1.0691,
+            "low": 1.0688,
+            "close": 1.0691
         },
         {
-            "time": "2026-12-23 19:15",
-            "open": 1.0677,
-            "high": 1.0678,
-            "low": 1.0677,
-            "close": 1.0678
+            "time": "2026-12-24 04:15",
+            "open": 1.0691,
+            "high": 1.0691,
+            "low": 1.0691,
+            "close": 1.0691
         },
         {
-            "time": "2026-12-23 19:20",
-            "open": 1.0678,
-            "high": 1.0678,
-            "low": 1.0677,
-            "close": 1.0677
+            "time": "2026-12-24 04:20",
+            "open": 1.0691,
+            "high": 1.0691,
+            "low": 1.0691,
+            "close": 1.0691
         },
         {
-            "time": "2026-12-23 19:25",
-            "open": 1.0677,
-            "high": 1.0677,
-            "low": 1.0676,
-            "close": 1.0676
+            "time": "2026-12-24 04:25",
+            "open": 1.0692,
+            "high": 1.0693,
+            "low": 1.0692,
+            "close": 1.0693
         },
         {
-            "time": "2026-12-23 19:30",
-            "open": 1.0676,
-            "high": 1.0676,
-            "low": 1.0676,
-            "close": 1.0676
+            "time": "2026-12-24 04:30",
+            "open": 1.0693,
+            "high": 1.0693,
+            "low": 1.0691,
+            "close": 1.0692
         },
         {
-            "time": "2026-12-23 19:35",
-            "open": 1.0676,
-            "high": 1.0677,
-            "low": 1.0676,
-            "close": 1.0677
+            "time": "2026-12-24 04:35",
+            "open": 1.0691,
+            "high": 1.0691,
+            "low": 1.0689,
+            "close": 1.0689
         },
         {
-            "time": "2026-12-23 19:40",
-            "open": 1.0676,
-            "high": 1.0676,
-            "low": 1.0675,
-            "close": 1.0675
+            "time": "2026-12-24 04:40",
+            "open": 1.0688,
+            "high": 1.0689,
+            "low": 1.0688,
+            "close": 1.0689
         },
         {
-            "time": "2026-12-23 19:45",
-            "open": 1.0675,
-            "high": 1.0675,
-            "low": 1.0673,
-            "close": 1.0675
+            "time": "2026-12-24 04:45",
+            "open": 1.0688,
+            "high": 1.0689,
+            "low": 1.0688,
+            "close": 1.0688
         },
         {
-            "time": "2026-12-23 19:50",
-            "open": 1.0675,
-            "high": 1.0677,
-            "low": 1.0675,
-            "close": 1.0676
+            "time": "2026-12-24 04:50",
+            "open": 1.0688,
+            "high": 1.0689,
+            "low": 1.0688,
+            "close": 1.0689
         },
         {
-            "time": "2026-12-23 19:55",
-            "open": 1.0677,
-            "high": 1.0677,
-            "low": 1.0676,
-            "close": 1.0677
+            "time": "2026-12-24 04:55",
+            "open": 1.0689,
+            "high": 1.0689,
+            "low": 1.0686,
+            "close": 1.0686
         },
         {
-            "time": "2026-12-23 20:00",
-            "open": 1.0677,
-            "high": 1.0677,
-            "low": 1.0676,
-            "close": 1.0676
+            "time": "2026-12-24 05:00",
+            "open": 1.0687,
+            "high": 1.0688,
+            "low": 1.0687,
+            "close": 1.0688
         },
         {
-            "time": "2026-12-23 20:05",
-            "open": 1.0676,
-            "high": 1.0677,
-            "low": 1.0676,
-            "close": 1.0677
+            "time": "2026-12-24 05:05",
+            "open": 1.0688,
+            "high": 1.0688,
+            "low": 1.0687,
+            "close": 1.0687
         },
         {
-            "time": "2026-12-23 20:10",
-            "open": 1.0677,
-            "high": 1.0677,
-            "low": 1.0676,
-            "close": 1.0677
+            "time": "2026-12-24 05:10",
+            "open": 1.0686,
+            "high": 1.0686,
+            "low": 1.0686,
+            "close": 1.0686
         },
         {
-            "time": "2026-12-23 20:15",
-            "open": 1.0677,
-            "high": 1.0678,
-            "low": 1.0677,
-            "close": 1.0678
+            "time": "2026-12-24 05:15",
+            "open": 1.0686,
+            "high": 1.0687,
+            "low": 1.0686,
+            "close": 1.0687
         },
         {
-            "time": "2026-12-23 20:20",
-            "open": 1.0679,
-            "high": 1.0679,
-            "low": 1.0679,
-            "close": 1.0679
+            "time": "2026-12-24 05:20",
+            "open": 1.0687,
+            "high": 1.0687,
+            "low": 1.0686,
+            "close": 1.0686
         },
         {
-            "time": "2026-12-23 20:25",
-            "open": 1.0679,
-            "high": 1.0679,
-            "low": 1.0679,
-            "close": 1.0679
+            "time": "2026-12-24 05:25",
+            "open": 1.0687,
+            "high": 1.0689,
+            "low": 1.0687,
+            "close": 1.0689
         },
         {
-            "time": "2026-12-23 20:30",
-            "open": 1.068,
-            "high": 1.0681,
-            "low": 1.068,
-            "close": 1.0681
+            "time": "2026-12-24 05:30",
+            "open": 1.0689,
+            "high": 1.0691,
+            "low": 1.0688,
+            "close": 1.0689
         },
         {
-            "time": "2026-12-23 20:35",
-            "open": 1.0681,
-            "high": 1.0681,
-            "low": 1.0681,
-            "close": 1.0681
+            "time": "2026-12-24 05:35",
+            "open": 1.0688,
+            "high": 1.0691,
+            "low": 1.0688,
+            "close": 1.0691
         },
         {
-            "time": "2026-12-23 20:40",
-            "open": 1.0681,
-            "high": 1.0681,
-            "low": 1.068,
-            "close": 1.068
+            "time": "2026-12-24 05:40",
+            "open": 1.0691,
+            "high": 1.0691,
+            "low": 1.0688,
+            "close": 1.0688
         },
         {
-            "time": "2026-12-23 20:45",
-            "open": 1.068,
-            "high": 1.0681,
-            "low": 1.068,
-            "close": 1.068
+            "time": "2026-12-24 05:45",
+            "open": 1.0687,
+            "high": 1.0691,
+            "low": 1.0687,
+            "close": 1.0691
         },
         {
-            "time": "2026-12-24 00:00",
-            "open": 1.0677,
-            "high": 1.0677,
-            "low": 1.0677,
-            "close": 1.0677
+            "time": "2026-12-24 05:50",
+            "open": 1.0691,
+            "high": 1.0691,
+            "low": 1.0689,
+            "close": 1.0689
         }
     ],
     "candles_15m": [
         {
-            "time": "2026-12-23 16:15",
-            "open": 1.0672,
-            "high": 1.0678,
-            "low": 1.0671,
-            "close": 1.0678
-        },
-        {
-            "time": "2026-12-23 16:30",
-            "open": 1.0677,
-            "high": 1.0679,
-            "low": 1.0676,
-            "close": 1.0676
-        },
-        {
-            "time": "2026-12-23 16:45",
-            "open": 1.0676,
-            "high": 1.0676,
-            "low": 1.0672,
-            "close": 1.0676
-        },
-        {
-            "time": "2026-12-23 17:00",
-            "open": 1.0676,
-            "high": 1.0676,
-            "low": 1.0673,
-            "close": 1.0675
-        },
-        {
-            "time": "2026-12-23 17:15",
-            "open": 1.0676,
-            "high": 1.0676,
-            "low": 1.0673,
-            "close": 1.0676
-        },
-        {
-            "time": "2026-12-23 17:30",
-            "open": 1.0677,
-            "high": 1.0679,
-            "low": 1.0677,
-            "close": 1.0679
-        },
-        {
-            "time": "2026-12-23 17:45",
-            "open": 1.068,
-            "high": 1.0681,
-            "low": 1.0678,
-            "close": 1.0679
-        },
-        {
-            "time": "2026-12-23 18:00",
+            "time": "2026-12-24 01:00",
             "open": 1.0679,
-            "high": 1.0679,
+            "high": 1.068,
+            "low": 1.0679,
+            "close": 1.068
+        },
+        {
+            "time": "2026-12-24 01:15",
+            "open": 1.068,
+            "high": 1.068,
             "low": 1.0677,
             "close": 1.0678
         },
         {
-            "time": "2026-12-23 18:15",
+            "time": "2026-12-24 01:30",
             "open": 1.0678,
-            "high": 1.0679,
+            "high": 1.0683,
             "low": 1.0678,
-            "close": 1.0678
+            "close": 1.0683
         },
         {
-            "time": "2026-12-23 18:30",
-            "open": 1.0677,
-            "high": 1.0678,
-            "low": 1.0676,
-            "close": 1.0677
+            "time": "2026-12-24 01:45",
+            "open": 1.0683,
+            "high": 1.0691,
+            "low": 1.0683,
+            "close": 1.0691
         },
         {
-            "time": "2026-12-23 18:45",
-            "open": 1.0677,
-            "high": 1.0678,
-            "low": 1.0676,
-            "close": 1.0677
+            "time": "2026-12-24 02:00",
+            "open": 1.0692,
+            "high": 1.0696,
+            "low": 1.0692,
+            "close": 1.0696
         },
         {
-            "time": "2026-12-23 19:00",
-            "open": 1.0678,
-            "high": 1.0678,
-            "low": 1.0677,
-            "close": 1.0677
+            "time": "2026-12-24 02:15",
+            "open": 1.0694,
+            "high": 1.0697,
+            "low": 1.0694,
+            "close": 1.0695
         },
         {
-            "time": "2026-12-23 19:15",
-            "open": 1.0677,
-            "high": 1.0678,
-            "low": 1.0676,
-            "close": 1.0676
+            "time": "2026-12-24 02:30",
+            "open": 1.0696,
+            "high": 1.0696,
+            "low": 1.0691,
+            "close": 1.0691
         },
         {
-            "time": "2026-12-23 19:30",
-            "open": 1.0676,
-            "high": 1.0677,
-            "low": 1.0675,
-            "close": 1.0675
+            "time": "2026-12-24 02:45",
+            "open": 1.0689,
+            "high": 1.0692,
+            "low": 1.0689,
+            "close": 1.0692
         },
         {
-            "time": "2026-12-23 19:45",
-            "open": 1.0675,
-            "high": 1.0677,
-            "low": 1.0673,
-            "close": 1.0677
+            "time": "2026-12-24 03:00",
+            "open": 1.0692,
+            "high": 1.0694,
+            "low": 1.0688,
+            "close": 1.0689
         },
         {
-            "time": "2026-12-23 20:00",
-            "open": 1.0677,
-            "high": 1.0677,
-            "low": 1.0676,
-            "close": 1.0677
+            "time": "2026-12-24 03:15",
+            "open": 1.0688,
+            "high": 1.0691,
+            "low": 1.0688,
+            "close": 1.0691
         },
         {
-            "time": "2026-12-23 20:15",
-            "open": 1.0677,
-            "high": 1.0679,
-            "low": 1.0677,
-            "close": 1.0679
+            "time": "2026-12-24 03:30",
+            "open": 1.0689,
+            "high": 1.0689,
+            "low": 1.0687,
+            "close": 1.0688
         },
         {
-            "time": "2026-12-23 20:30",
-            "open": 1.068,
-            "high": 1.0681,
-            "low": 1.068,
-            "close": 1.068
+            "time": "2026-12-24 03:45",
+            "open": 1.0688,
+            "high": 1.0691,
+            "low": 1.0688,
+            "close": 1.0689
         },
         {
-            "time": "2026-12-23 20:45",
-            "open": 1.068,
-            "high": 1.0681,
-            "low": 1.068,
-            "close": 1.068
+            "time": "2026-12-24 04:00",
+            "open": 1.0689,
+            "high": 1.0691,
+            "low": 1.0688,
+            "close": 1.0691
         },
         {
-            "time": "2026-12-24 00:00",
-            "open": 1.0677,
-            "high": 1.0677,
-            "low": 1.0677,
-            "close": 1.0677
+            "time": "2026-12-24 04:15",
+            "open": 1.0691,
+            "high": 1.0693,
+            "low": 1.0691,
+            "close": 1.0693
+        },
+        {
+            "time": "2026-12-24 04:30",
+            "open": 1.0693,
+            "high": 1.0693,
+            "low": 1.0688,
+            "close": 1.0689
+        },
+        {
+            "time": "2026-12-24 04:45",
+            "open": 1.0688,
+            "high": 1.0689,
+            "low": 1.0686,
+            "close": 1.0686
+        },
+        {
+            "time": "2026-12-24 05:00",
+            "open": 1.0687,
+            "high": 1.0688,
+            "low": 1.0686,
+            "close": 1.0686
+        },
+        {
+            "time": "2026-12-24 05:15",
+            "open": 1.0686,
+            "high": 1.0689,
+            "low": 1.0686,
+            "close": 1.0689
+        },
+        {
+            "time": "2026-12-24 05:30",
+            "open": 1.0689,
+            "high": 1.0691,
+            "low": 1.0688,
+            "close": 1.0688
+        },
+        {
+            "time": "2026-12-24 05:45",
+            "open": 1.0687,
+            "high": 1.0691,
+            "low": 1.0687,
+            "close": 1.0689
         }
     ],
     "candles_h1": [
-        {
-            "time": "2026-12-22 16:00",
-            "open": 1.0705,
-            "high": 1.0705,
-            "low": 1.0695,
-            "close": 1.0704
-        },
-        {
-            "time": "2026-12-22 17:00",
-            "open": 1.0705,
-            "high": 1.0705,
-            "low": 1.0699,
-            "close": 1.0705
-        },
-        {
-            "time": "2026-12-22 18:00",
-            "open": 1.0705,
-            "high": 1.0707,
-            "low": 1.0703,
-            "close": 1.0705
-        },
-        {
-            "time": "2026-12-22 19:00",
-            "open": 1.0707,
-            "high": 1.0708,
-            "low": 1.0703,
-            "close": 1.0708
-        },
-        {
-            "time": "2026-12-22 20:00",
-            "open": 1.0707,
-            "high": 1.0707,
-            "low": 1.0703,
-            "close": 1.0705
-        },
-        {
-            "time": "2026-12-22 21:00",
-            "open": 1.0705,
-            "high": 1.0705,
-            "low": 1.0703,
-            "close": 1.0703
-        },
-        {
-            "time": "2026-12-22 22:00",
-            "open": 1.0707,
-            "high": 1.0707,
-            "low": 1.07,
-            "close": 1.0704
-        },
-        {
-            "time": "2026-12-22 23:00",
-            "open": 1.0704,
-            "high": 1.0707,
-            "low": 1.0703,
-            "close": 1.0707
-        },
         {
             "time": "2026-12-23 00:00",
             "open": 1.0705,
@@ -586,24 +530,73 @@
             "open": 1.0677,
             "high": 1.0681,
             "low": 1.0676,
+            "close": 1.0679
+        },
+        {
+            "time": "2026-12-23 21:00",
+            "open": 1.0679,
+            "high": 1.068,
+            "low": 1.0678,
             "close": 1.068
+        },
+        {
+            "time": "2026-12-23 22:00",
+            "open": 1.068,
+            "high": 1.0683,
+            "low": 1.0676,
+            "close": 1.0677
+        },
+        {
+            "time": "2026-12-23 23:00",
+            "open": 1.0679,
+            "high": 1.0679,
+            "low": 1.0676,
+            "close": 1.0677
         },
         {
             "time": "2026-12-24 00:00",
             "open": 1.0677,
-            "high": 1.0677,
+            "high": 1.0679,
             "low": 1.0677,
-            "close": 1.0677
+            "close": 1.0679
+        },
+        {
+            "time": "2026-12-24 01:00",
+            "open": 1.0679,
+            "high": 1.0691,
+            "low": 1.0677,
+            "close": 1.0691
+        },
+        {
+            "time": "2026-12-24 02:00",
+            "open": 1.0692,
+            "high": 1.0697,
+            "low": 1.0689,
+            "close": 1.0692
+        },
+        {
+            "time": "2026-12-24 03:00",
+            "open": 1.0692,
+            "high": 1.0694,
+            "low": 1.0687,
+            "close": 1.0689
+        },
+        {
+            "time": "2026-12-24 04:00",
+            "open": 1.0689,
+            "high": 1.0693,
+            "low": 1.0686,
+            "close": 1.0686
+        },
+        {
+            "time": "2026-12-24 05:00",
+            "open": 1.0687,
+            "high": 1.0691,
+            "low": 1.0686,
+            "close": 1.0689
         }
     ],
     "candles_h4": [
-        {
-            "time": "2026-12-22 12:00",
-            "open": 1.0702,
-            "high": 1.0717,
-            "low": 1.0692,
-            "close": 1.0704
-        },
         {
             "time": "2026-12-22 16:00",
             "open": 1.0705,
@@ -656,16 +649,23 @@
         {
             "time": "2026-12-23 20:00",
             "open": 1.0677,
-            "high": 1.0681,
+            "high": 1.0683,
             "low": 1.0676,
-            "close": 1.068
+            "close": 1.0677
         },
         {
             "time": "2026-12-24 00:00",
             "open": 1.0677,
-            "high": 1.0677,
+            "high": 1.0697,
             "low": 1.0677,
-            "close": 1.0677
+            "close": 1.0689
+        },
+        {
+            "time": "2026-12-24 04:00",
+            "open": 1.0689,
+            "high": 1.0693,
+            "low": 1.0686,
+            "close": 1.0689
         }
     ],
     "candles_daily": [
@@ -700,9 +700,9 @@
         {
             "time": "2026-12-24 00:00",
             "open": 1.0679,
-            "high": 1.0679,
+            "high": 1.0697,
             "low": 1.0676,
-            "close": 1.0677
+            "close": 1.0689
         }
     ],
     "news_bias": "unavailable",
@@ -712,5 +712,5 @@
     ],
     "session": "Off-Session",
     "volatility": "low",
-    "wise_words": "Joke: Why did the trader break up with his girlfriend? Because she wanted a long-term commitment, but he only believed in scalping."
+    "wise_words": "Motivation: Every loss is tuition. The market is the teacher, and you are the student."
 }
