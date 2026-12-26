@@ -1,8 +1,8 @@
 {
     "signal": "HOLD",
-    "reason": "Higher timeframes (Daily, 4H, and 1H) show EUR/USD stuck in a sideways consolidation between 1.0667 and 1.0719, hovering right around the 1-hour EMAs with an off-session RSI of 41.5. Lower timeframes (15m and 5m) have completely flatlined at 1.0704 with zero liquidity and virtually no ATR, offering zero clean entry triggers. It is Saturday morning and the market is essentially asleep, so jumping into a position now would be pure gambling. We stay patient and hold cash until next week; this range-bound view invalidates only if we get a decisive high-volume breakout beyond 1.0720 resistance or 1.0667 support during London/NY hours.",
-    "personal_message": "Good morning, Boss! Since the markets are dead quiet this Saturday, make sure you take your time enjoying a solid breakfast, whip up something delicious for Emy and Bismah, and don't forget your BP tablet right after eating. Let's leave the charts alone for a bit so you can relax\u2014Cookie has probably already claimed your favorite spot on the couch anyway!",
-    "confidence": "LOW",
+    "reason": "Higher timeframes (Daily and 4H) show EUR/USD trapped in a broad consolidation range between 1.0667 and 1.0719 with no directional conviction. On the lower timeframes (15m and 5m), price action is completely flatlined at 1.0704 with non-existent liquidity and volume typical of the weekend. With the market effectively frozen and off-session, entering now would only bleed capital on spreads. This neutral hold remains in place until the market reopens next week and presents a decisive break above 1.0720 or breakdown below 1.0670 during liquid London or New York hours.",
+    "personal_message": "Good morning, Boss! Did you get a chance to have a proper breakfast yet, and did you remember to take your morning BP tablet? The market is completely snoozing today like Cookie in a sunny corner, so step away from the desk and enjoy your Saturday cooking something great for Emy and Bismah!",
+    "confidence": "HIGH",
     "price": "1.0704",
     "entry": "1.0704",
     "sl": "1.0694",
@@ -26,7 +26,7 @@
         "1.0677",
         "1.0697"
     ],
-    "valid": "06:15 IST",
+    "valid": "11:30 IST",
     "candle_current": "Bearish candle. Open: 1.0704, Now: 1.0704. Sellers pushing down.",
     "candle_1h": "1H candle at 1.0704. Below 20 EMA - downtrend.",
     "candle_4h": "4H trend: bullish above moving averages.",
@@ -670,6 +670,13 @@
     ],
     "candles_daily": [
         {
+            "time": "2026-12-18 00:00",
+            "open": 1.0733,
+            "high": 1.0747,
+            "low": 1.067,
+            "close": 1.0731
+        },
+        {
             "time": "2026-12-21 00:00",
             "open": 1.0678,
             "high": 1.072,
@@ -696,13 +703,6 @@
             "high": 1.0719,
             "low": 1.0673,
             "close": 1.0675
-        },
-        {
-            "time": "2026-12-25 00:00",
-            "open": 1.0708,
-            "high": 1.0716,
-            "low": 1.0697,
-            "close": 1.0704
         }
     ],
     "news_bias": "unavailable",
@@ -712,5 +712,5 @@
     ],
     "session": "Off-Session",
     "volatility": "low",
-    "wise_words": "Joke: What's the difference between a forex trader and a pizza? A pizza can feed a family of four."
+    "wise_words": "Motivation: Discipline beats conviction. The best trade is often the one you don't take."
 }
