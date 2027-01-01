@@ -1,12 +1,12 @@
 {
-    "signal": "SELL",
-    "reason": "Technical signal: Price below 20 EMA, RSI at 21.8.",
-    "personal_message": "Good evening, Boss. Stay disciplined today.",
+    "signal": "HOLD",
+    "reason": "Higher timeframes (Daily, 4H, 1H) remain locked in a solid downtrend below the EMAs, but 1H RSI is heavily oversold at 21.9 right on key support at 1.0537. Lower timeframes (5m, 15m) show dead-flat candles with zero volatility and nonexistent volume, reflecting the weekend market close. As conservative traders, chasing a short into support during an illiquid off-session is a trap. We remain sidelined until the fresh weekly open brings real order flow; a clean breakdown below 1.0537 confirms further downside, while a push above 1.0565 invalidates immediate bearish continuation.",
+    "personal_message": "Good morning Boss! The charts are completely asleep for the weekend, so take it easy, cook up a wonderful breakfast for Emy and Bismah, and make sure to take your BP tablet right after. Give Cookie a pet for me and enjoy a relaxed Saturday with the family!",
     "confidence": "MEDIUM",
-    "price": "1.0552",
-    "entry": "1.0552",
-    "sl": "1.0568",
-    "tp": "1.0519",
+    "price": "1.0544",
+    "entry": "1.0544",
+    "sl": "1.0528",
+    "tp": "1.0577",
     "atr": "0.0011",
     "support": "1.0537",
     "resistance": "1.0636",
@@ -19,59 +19,17 @@
         "1.0612"
     ],
     "swing_lows": [
-        "1.0609",
         "1.06",
         "1.0599",
         "1.0589",
-        "1.0562"
+        "1.0562",
+        "1.0537"
     ],
-    "valid": "22:59 IST",
-    "candle_current": "Bearish candle. Open: 1.0552, Now: 1.0552. Sellers pushing down.",
-    "candle_1h": "1H candle at 1.0552. Below 20 EMA - downtrend.",
+    "valid": "05:06 IST",
+    "candle_current": "Bearish candle. Open: 1.0544, Now: 1.0544. Sellers pushing down.",
+    "candle_1h": "1H candle at 1.0544. Below 20 EMA - downtrend.",
     "candle_4h": "4H trend: bearish below moving averages.",
     "candles_5m": [
-        {
-            "time": "2026-12-31 21:00",
-            "open": 1.054,
-            "high": 1.0542,
-            "low": 1.054,
-            "close": 1.0542
-        },
-        {
-            "time": "2026-12-31 21:05",
-            "open": 1.0542,
-            "high": 1.0542,
-            "low": 1.0541,
-            "close": 1.0541
-        },
-        {
-            "time": "2026-12-31 21:10",
-            "open": 1.0541,
-            "high": 1.0542,
-            "low": 1.0541,
-            "close": 1.0542
-        },
-        {
-            "time": "2026-12-31 21:15",
-            "open": 1.0543,
-            "high": 1.0543,
-            "low": 1.0542,
-            "close": 1.0543
-        },
-        {
-            "time": "2026-12-31 21:20",
-            "open": 1.0543,
-            "high": 1.0543,
-            "low": 1.0542,
-            "close": 1.0543
-        },
-        {
-            "time": "2026-12-31 21:25",
-            "open": 1.0543,
-            "high": 1.0543,
-            "low": 1.0542,
-            "close": 1.0543
-        },
         {
             "time": "2026-12-31 21:30",
             "open": 1.0543,
@@ -239,23 +197,51 @@
             "high": 1.0552,
             "low": 1.0552,
             "close": 1.0552
+        },
+        {
+            "time": "2027-01-01 22:00",
+            "open": 1.0544,
+            "high": 1.0544,
+            "low": 1.0544,
+            "close": 1.0544
+        },
+        {
+            "time": "2027-01-01 22:05",
+            "open": 1.0544,
+            "high": 1.0544,
+            "low": 1.0544,
+            "close": 1.0544
+        },
+        {
+            "time": "2027-01-01 22:10",
+            "open": 1.0544,
+            "high": 1.0544,
+            "low": 1.0544,
+            "close": 1.0544
+        },
+        {
+            "time": "2027-01-01 22:15",
+            "open": 1.0544,
+            "high": 1.0544,
+            "low": 1.0544,
+            "close": 1.0544
+        },
+        {
+            "time": "2027-01-01 22:20",
+            "open": 1.0544,
+            "high": 1.0544,
+            "low": 1.0544,
+            "close": 1.0544
+        },
+        {
+            "time": "2027-01-01 22:25",
+            "open": 1.0544,
+            "high": 1.0544,
+            "low": 1.0544,
+            "close": 1.0544
         }
     ],
     "candles_15m": [
-        {
-            "time": "2026-12-31 18:30",
-            "open": 1.0544,
-            "high": 1.055,
-            "low": 1.0544,
-            "close": 1.055
-        },
-        {
-            "time": "2026-12-31 18:45",
-            "open": 1.0549,
-            "high": 1.055,
-            "low": 1.0547,
-            "close": 1.0549
-        },
         {
             "time": "2026-12-31 19:00",
             "open": 1.0547,
@@ -381,16 +367,23 @@
             "high": 1.0552,
             "low": 1.0552,
             "close": 1.0552
+        },
+        {
+            "time": "2027-01-01 22:00",
+            "open": 1.0544,
+            "high": 1.0544,
+            "low": 1.0544,
+            "close": 1.0544
+        },
+        {
+            "time": "2027-01-01 22:15",
+            "open": 1.0544,
+            "high": 1.0544,
+            "low": 1.0544,
+            "close": 1.0544
         }
     ],
     "candles_h1": [
-        {
-            "time": "2026-12-30 19:00",
-            "open": 1.0606,
-            "high": 1.0613,
-            "low": 1.0599,
-            "close": 1.0599
-        },
         {
             "time": "2026-12-30 20:00",
             "open": 1.0601,
@@ -593,16 +586,16 @@
             "high": 1.0552,
             "low": 1.0552,
             "close": 1.0552
+        },
+        {
+            "time": "2027-01-01 22:00",
+            "open": 1.0544,
+            "high": 1.0544,
+            "low": 1.0544,
+            "close": 1.0544
         }
     ],
     "candles_h4": [
-        {
-            "time": "2026-12-30 16:00",
-            "open": 1.0622,
-            "high": 1.0622,
-            "low": 1.0599,
-            "close": 1.0599
-        },
         {
             "time": "2026-12-30 20:00",
             "open": 1.0601,
@@ -665,6 +658,13 @@
             "high": 1.0552,
             "low": 1.0552,
             "close": 1.0552
+        },
+        {
+            "time": "2027-01-01 20:00",
+            "open": 1.0544,
+            "high": 1.0544,
+            "low": 1.0544,
+            "close": 1.0544
         }
     ],
     "candles_daily": [
@@ -700,8 +700,8 @@
             "time": "2027-01-01 00:00",
             "open": 1.0552,
             "high": 1.0552,
-            "low": 1.0552,
-            "close": 1.0552
+            "low": 1.0544,
+            "close": 1.0544
         }
     ],
     "news_bias": "unavailable",
@@ -711,5 +711,5 @@
     ],
     "session": "Off-Session",
     "volatility": "low",
-    "wise_words": "Joke: A trader walked into a bar. He ordered a beer. Then he ordered another. Then he realized he was in a bear market."
+    "wise_words": "Joke: What's the difference between a forex trader and a pizza? A pizza can feed a family of four."
 }
